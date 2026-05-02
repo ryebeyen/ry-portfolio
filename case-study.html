@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patreon Redesign Case Study</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+      color: #ddd;
+    }
+
+    nav {
+      background: white;
+      padding: 15px 20px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    nav a {
+      color: #111;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 10px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      padding: 30px;
+      margin-bottom: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #111;
+    }
+
+    ul {
+      padding-left: 25px;
+    }
+
+    .image-box {
+      background: #eee;
+      border: 2px dashed #bbb;
+      padding: 30px;
+      text-align: center;
+      color: #666;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    .caption {
+      font-size: 0.9rem;
+      color: #666;
+      margin-top: 8px;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #666;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.7rem;
+      }
+
+      section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Reducing Cognitive Load in a Patreon-Style Creator Platform</h1>
+    <p>A case study showing how we redesigned a creator platform from Figma to a working website.</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="case-study.html">Case Study</a>
+  </nav>
+
+  <main>
+
+    <section>
+      <h2>Problem</h2>
+      <p>
+        The main problem with the original Patreon-style site was cognitive load and visual clutter.
+        While the core features worked, too many elements were competing for attention at once.
+        This made it harder for users to quickly understand where to look, what actions to take,
+        and how to navigate the site.
+      </p>
+
+      <p>
+        Our goal was to simplify the user experience by reducing clutter, improving spacing,
+        and making the most important content easier to find.
+      </p>
+    </section>
+
+    <section>
+      <h2>Design Process: Figma to Website</h2>
+      <p>
+        We began the project in Figma, where we designed the layout and structure before writing
+        any code. This helped us plan the user experience first instead of jumping straight into
+        development.
+      </p>
+
+      <p>Starting in Figma allowed us to:</p>
+
+      <ul>
+        <li>Experiment with layout and spacing</li>
+        <li>Reduce clutter visually before building</li>
+        <li>Organize content into clear sections</li>
+        <li>Focus on a mobile-first design</li>
+      </ul>
+
+      <p>
+        After finalizing the design in Figma, we converted the prototype into a working website
+        using HTML, CSS, and JavaScript. This helped make sure the final product matched our
+        intended layout while still being functional and responsive.
+      </p>
+
+      <img src="figma.png" style="width:100%; border-radius:10px;">
+      <p class="caption">Figure 1: Figma prototype used to plan layout, spacing, and content organization.</p>
+    </section>
+
+    <section>
+      <h2>Process</h2>
+      <p>
+        After reviewing the initial design, we identified areas where the interface felt crowded
+        and overwhelming. Too many elements were placed close together, making the page harder
+        to scan.
+      </p>
+
+      <p>To reduce cognitive load, we focused on:</p>
+
+      <ul>
+        <li>Increasing spacing between sections</li>
+        <li>Grouping related content together</li>
+        <li>Simplifying navigation</li>
+        <li>Removing unnecessary visual noise</li>
+        <li>Making key actions stand out more clearly</li>
+      </ul>
+
+      <p>
+        These changes made the layout feel cleaner and easier to understand.
+      </p>
+    </section>
+
+    <section>
+      <h2>Design Decisions</h2>
+      <p>
+        One of our main design decisions was to prioritize clarity over density. Instead of showing
+        too much information at once, we structured the layout so users could process content step
+        by step.
+      </p>
+
+      <p>
+        We also improved navigation so users could easily move between pages such as Home, Search,
+        Profile, Notifications, Account, Membership, and Payment.
+      </p>
+
+      <p>
+        By organizing these sections more clearly, we made it easier for users to navigate the site
+        without confusion or extra effort.
+      </p>
+    </section>
+
+    <section>
+      <h2>Testing and Feedback</h2>
+      <p>
+        We tested the design by interacting with the site across different screen sizes and checking
+        how easy it was to navigate and understand each page.
+      </p>
+
+      <p>We found that:</p>
+
+      <ul>
+        <li>Cleaner spacing improved readability</li>
+        <li>Simplified layouts made navigation easier</li>
+        <li>Reducing clutter made the site feel less overwhelming</li>
+      </ul>
+
+      <p>
+        Based on this, we refined spacing, adjusted layout structure, and improved the visibility
+        of key elements.
+      </p>
+    </section>
+
+    <section>
+      <h2>Final Product</h2>
+      <p>
+        The final version of the site provides a cleaner and more organized user experience.
+        Users can now navigate more easily and understand the layout without feeling overwhelmed.
+      </p>
+
+      <p>
+        By reducing cognitive load and visual clutter, we created a platform that feels more
+        intuitive and user-friendly while still maintaining all core functionality.
+      </p>
+
+      <img src="site.png" style="width:100%; border-radius:10px;">
+      <p class="caption">Figure 2: Final implemented website with improved spacing and clearer visual hierarchy.</p>
+    </section>
+
+    <section>
+      <h2>Reflection</h2>
+      <p>
+        This project showed us that good design is not just about adding features, but also about
+        removing unnecessary complexity. Starting in Figma helped us plan the layout before building,
+        which made the final implementation smoother.
+      </p>
+
+      <p>
+        By focusing on simplicity and organization, we were able to create a design that feels
+        easier to use without changing the core functionality of the platform.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Patreon-Style Creator Platform Case Study</p>
+  </footer>
+
+</body>
+</html>
